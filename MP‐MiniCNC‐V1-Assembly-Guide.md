@@ -48,4 +48,10 @@
 ![](https://github.com/FAB619/MP-MiniCNC-V1/blob/main/media/GitHub%20Post/MP-MiniCNC-%20V1-2023_AssemblyGuide47.jpg)
 ![](https://github.com/FAB619/MP-MiniCNC-V1/blob/main/media/GitHub%20Post/MP-MiniCNC-%20V1-2023_AssemblyGuide48.jpg)
 ![](https://github.com/FAB619/MP-MiniCNC-V1/blob/main/media/GitHub%20Post/MP-MiniCNC-%20V1-2023_AssemblyGuide49.jpg)
+![](https://github.com/FAB619/MP-MiniCNC-V1/blob/main/media/GitHub%20Post/MP-MiniCNC-%20V1-2023_AssemblyGuide50.jpg)
+![](https://github.com/FAB619/MP-MiniCNC-V1/blob/main/media/GitHub%20Post/MP-MiniCNC-%20V1-2023_AssemblyGuide51.jpg)
+![](https://github.com/FAB619/MP-MiniCNC-V1/blob/main/media/GitHub%20Post/MP-MiniCNC-%20V1-2023_AssemblyGuide52.jpg)
+![](https://github.com/FAB619/MP-MiniCNC-V1/blob/main/media/GitHub%20Post/MP-MiniCNC-%20V1-2023_AssemblyGuide53.jpg)
+![](https://github.com/FAB619/MP-MiniCNC-V1/blob/main/media/GitHub%20Post/MP-MiniCNC-%20V1-2023_AssemblyGuide54.jpg)
+
 
